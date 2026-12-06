@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Aitsam, a software engineer based in Islamabad, Web Developer with 6 years of experience in designing and developing user interfaces, testing, debugging, and eCommerce technologies. Proven ability in optimizing web functionality that improve data retrieval and workflow efficiencies using modern frontends & backends.
+I'm Aitsam, a software engineer based in Islamabad, Web Developer with 8 years of experience in designing and developing user interfaces, testing, debugging, and eCommerce technologies. Proven ability in optimizing web functionality that improve data retrieval and workflow efficiencies using modern frontends & backends.
 
 Graduated from [Virtual University of Pakistan](https://www.vu.edu.pk/) in Software Engineering, I am also working as a Associate Principal Software Engineer (APSE) at [TEO International](https://teo-intl.com), where I work on a wide variety of interesting and meaningful projects on a daily basis.
 
@@ -22,6 +22,7 @@ Here are a few technologies 🔭 I’m currently working on with recently:
   - React Native
   - Node.js
   - Express
+  - NestJS
   - WebSockets
   - SQL/NOSQL
   - Mongo/MySQL/PostgreSQL
@@ -31,8 +32,17 @@ Here are a few technologies 🔭 I’m currently working on with recently:
   - GraphQL
   - TypeScript
   - Redux
+  - Zustand
+  - TailwindCss
+  - Hermes & OpenClaw
+  - Claude/Codex
+  - n8n
+  - ChromaDB and pgVector
   - RxJS
   - NextJS
+  - Rust
+  - Go/Golang
+  - Java Springboot
 
 <img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
 <img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
